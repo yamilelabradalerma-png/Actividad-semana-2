@@ -1,0 +1,13 @@
+Pienso que aprender a usar la terminal es importante porque facilita el trabajo en un proyecto. 
+Al principio puede parecer complicada, pero con la práctica se entiende mejor. 
+Permite crear y organizar archivos de forma rápida. 
+También ayuda a trabajar sin depender de programas gráficos. 
+Es muy útil para usar herramientas como Git y guardar cambios. 
+Además, permite tener un mejor control de lo que se hace. 
+Usar la terminal también ayuda a entender cómo funciona el computador. 
+Esto hace que uno sea más independiente al trabajar. 
+Poco a poco se vuelve una herramienta necesaria. 
+Por eso considero que es fundamental en la programación.
+Usarla mejora la productividad.                      
+
+
