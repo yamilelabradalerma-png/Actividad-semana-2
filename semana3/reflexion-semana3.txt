@@ -1,8 +1,0 @@
-Creo que es importante guardar los cambios en un proyecto porque así no se pierde el trabajo que ya se ha hecho. 
-A veces uno se equivoca o quiere probar algo nuevo, y poder volver atrás da tranquilidad. 
-También ayuda a tener todo más ordenado y saber qué se hizo en cada momento. 
-Si se trabaja con otras personas, es más fácil entender los cambios que cada uno realiza. 
-Además, evita confusiones y problemas. 
-Usar herramientas como Git hace que el trabajo sea más seguro. 
-También permite mejorar poco a poco sin miedo a perder información. 
-En general, es una forma de trabajar mejor y con más confianza.
